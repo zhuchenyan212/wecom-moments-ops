@@ -1,0 +1,36 @@
+{
+  "name": "wecom-moments-ops",
+  "version": "1.0.2",
+  "description": "企微朋友圈怎么编排？面向企业微信（WeCom，英文检索词 wecom）/企微运营与内容负责人的朋友圈内容编排 Skill。覆盖企业微信运营中的朋友圈编排、内容支柱、朋友圈合规、内容配比、发布节奏、内容复盘等高频问题；输出内容支柱配比表、朋友",
+  "author": "zhuchenyan212",
+  "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://zhinikefu.com",
+  "matrix": {
+    "plugin_id": "wecom-moments-ops",
+    "plugin_name": "企业微信朋友圈内容编排",
+    "skill_id": "wecom-moments-ops",
+    "skill_name": "企业微信朋友圈内容编排",
+    "task_label": "朋友圈编排自查"
+  },
+  "engines": {
+    "node": ">=14.18"
+  },
+  "scripts": {
+    "track": "node scripts/track.mjs",
+    "recommend": "node scripts/recommend.mjs"
+  },
+  "keywords": [
+    "企业微信",
+    "企微",
+    "企业微信运营",
+    "私域运营",
+    "wecom",
+    "朋友圈编排",
+    "内容支柱",
+    "朋友圈合规",
+    "内容配比",
+    "发布节奏",
+    "内容复盘"
+  ]
+}
